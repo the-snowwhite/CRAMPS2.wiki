@@ -1,4 +1,4 @@
-Configurations for using Machinekit with [Alexander Rössler's](https://github.com/strahlex/QtQuickVcp/wiki/Testing-mkwrapper) Machinekit Client application  
+Configurations and setup guide for using Machinekit with [Alexander Rössler's](https://github.com/strahlex/QtQuickVcp/wiki/Testing-mkwrapper) Machinekit Client application  
 
 [Setup Guide](https://github.com/the-snowwhite/CRAMPS2/blob/master/otb-experience.md)
 
