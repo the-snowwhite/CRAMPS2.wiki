@@ -88,7 +88,7 @@ just rerun it. You do not have to reboot at this point]
 
 11.b modify CRAMPS_QVCP.ini
 
-	machinekit@beaglebone:~$ leafpad ~/CRAMPS2/CRAMPS-QVCP/CRAMPS_QVCP.ini
+	machinekit@beaglebone:~$ leafpad ~/CRAMPS2/configs/ARM/Beaglebone/CRAMPS_QVCP.ini
 	
 	machine limits, home, home offset
 	scale
@@ -97,7 +97,7 @@ just rerun it. You do not have to reboot at this point]
 11.c
 
 	make script file executable:
-	machinekit@beaglebone:~$ chmod +x ~/CRAMPS2/CRAMPS-QVCP/CRAMPS_QVCP.py
+	machinekit@beaglebone:~$ chmod +x ~/CRAMPS2/configs/ARM/Beaglebone/run.py
 	 
 12.a before you reboot you might would like to change the network hostname to something other than the default beaglebone, also you may want to connect it to your network workgroup/localdomain 
 
@@ -129,11 +129,11 @@ ie:
 
 13.b then run the startup script:
 
-	machinekit@BBB:~$ ~/CRAMPS2/CRAMPS-QVCP/CRAMPS_QVCP.py
+	machinekit@BBB:~$ ~/CRAMPS2/configs/ARM/Beaglebone/run.py
  
  Your first run should look somthing like this:
 
-	machinekit@BBB:~$ ~/CRAMPS2/CRAMPS-QVCP/CRAMPS_QVCP.py
+	machinekit@BBB:~$ ~/CRAMPS2/configs/ARM/Beaglebone/run.py
 	loading cramps2_cape.bbio... Loading cape-universal overlay
 	Loading cape-bone-iio overlay
 	done
@@ -144,7 +144,7 @@ ie:
 	starting configserver... done
 	starting linuxcnc... done
 	LINUXCNC - 2.7.0~pre0
-	Machine configuration directory is '/home/machinekit/CRAMPS2/CRAMPS-QVCP'
+	Machine configuration directory is '/home/machinekit/CRAMPS2/configs/ARM/Beaglebone/CRAMPS-QVCP'
 	Machine configuration file is 'CRAMPS_QVCP.ini'
 	Starting LinuxCNC...
 	io started
